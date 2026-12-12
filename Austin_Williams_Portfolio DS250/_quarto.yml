@@ -1,0 +1,14 @@
+project:
+  type: website
+  output-dir: docs
+  render: [index.qmd, resume.qmd]
+website:
+  title: Austin Williams
+  search: false
+format:
+  html:
+    theme: none
+    css: styles.css
+    toc: false
+    anchor-sections: false
+    include-before-body: nav.html

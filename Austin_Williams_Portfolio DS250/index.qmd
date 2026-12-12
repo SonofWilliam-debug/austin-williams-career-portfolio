@@ -1,0 +1,29 @@
+---
+pagetitle: Austin Williams | Accounting and Data Science
+---
+
+**Accounting & Data Science**
+
+# Austin Williams
+
+I’m an accounting student at BYU–Idaho with a minor in data science. I’m looking for a 2027 internship where I can put my interests in audit and tax to work.
+
+[View my résumé →](resume.html)
+
+## Featured project
+
+### Outdoor recreation rental workbook
+
+I’m especially proud of the interactive Excel workbook I built with VBA for an outdoor recreation rental company. Staff can add customers, create rental orders, process returns and check the inventory list, all in one workbook.
+
+## How I use data
+
+One question I like to ask when reading a financial statement is why a company can report a profit while its cash balance falls. I start by looking at what changed in accounts receivable and inventory. Those balances can show where cash is tied up.
+
+I use Excel and VBA for calculations, Python and SQL to explore records, and Tableau to explain what I find.
+
+## Where I’m headed
+
+I plan to pursue my CPA and explore forensic accounting and international tax.
+
+[Connect on LinkedIn ↗](https://www.linkedin.com/in/austin-williams2026/)

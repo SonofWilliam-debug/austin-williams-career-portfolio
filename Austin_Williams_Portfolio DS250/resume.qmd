@@ -1,0 +1,62 @@
+---
+pagetitle: Résumé | Austin Williams
+---
+
+**Résumé / Accounting & Data Science**
+
+# Austin Williams
+
+Seeking a 2027 accounting internship in audit or tax. [LinkedIn ↗](https://www.linkedin.com/in/austin-williams2026/)
+
+## Education
+
+### B.S. in Accounting
+
+Brigham Young University–Idaho · Rexburg, ID · Expected Fall 2027
+
+Minor in Data Science
+
+## Technical skills
+
+- **Excel and VBA** — Built an interactive workbook for an outdoor recreation rental company to add customers, create rental orders, process returns and view inventory.
+- **Revenue recognition** — Built an Excel VBA calculator to determine revenue under the percentage-of-completion method.
+- **Data analysis** — Use Python, Polars and SQL to filter, group and summarize records. Built Tableau dashboards from raw datasets.
+- **Financial reporting** — Calculated operating cash flow by adjusting net income for noncash items and changes in working capital.
+
+## Experience
+
+### Store Associate
+
+In-N-Out Burger · Surprise, AZ · Apr 2025 – Apr 2026
+
+Handled cash transactions and worked with teammates to verify orders during rushes.
+
+### Order Picker and Loading Dock Associate
+
+Amazon GYR1 · Goodyear, AZ · Apr 2024 – Sep 2024
+
+Picked customer orders and supported loading dock operations.
+
+### Forklift Operator
+
+The Church of Jesus Christ of Latter-day Saints · Kaysville, UT · Jan – Apr 2023
+
+Moved inventory by forklift to meet handling deadlines.
+
+### Associate Trainer and Forklift Operator
+
+Amazon · Goodyear, AZ · Jan – Sep 2022
+
+Trained new associates to operate several types of powered industrial trucks safely. Received incoming inventory and handled related office tasks.
+
+### Volunteer Missionary
+
+The Church of Jesus Christ of Latter-day Saints · Boise, ID and Argentina · Jun 2020 – Dec 2021
+
+Trained volunteers and coordinated schedules for in-person and online outreach.
+
+### Recreation Associate
+
+City of Surprise · Surprise, AZ · May 2018 – Jun 2020
+
+Organized and scored youth sports games and supervised summer program participants.
